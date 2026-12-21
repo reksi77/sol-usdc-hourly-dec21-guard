@@ -22,7 +22,7 @@ import { runBars, type OrderInput } from './vendor/makefun-bars.ts';
 const FIRST_CHECK = 18; // bars of history before the first decision
 const CHECK_EVERY = 12; // decide twice a day, not every bar (turnover kills)
 const DIP_SCORE = 0.015; // weighted trend must be below -1.5% to buy weakness
-const DIP_EXPOSURE = 0.35; // total equity into the two weakest names
+const DIP_EXPOSURE = 0.3; // total equity into the two weakest names
 const DIP_NAMES = 2;
 const BULL_BASKET = 0.07; // per-name weight when the whole board is rising
 const BULL_MEDIAN_R12 = 0.015;
